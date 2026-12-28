@@ -4,3 +4,4 @@ invoice_workspace/*.csv
 invoice_workspace/timelogs/
 invoice_workspace/drafts/
 invoice_workspace/invoices/
+invoice_workspace/reminders/
