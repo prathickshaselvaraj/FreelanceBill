@@ -1,0 +1,6 @@
+__pycache__/
+invoice_workspace/profile.txt
+invoice_workspace/*.csv
+invoice_workspace/timelogs/
+invoice_workspace/drafts/
+invoice_workspace/invoices/
